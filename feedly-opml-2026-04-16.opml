@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<opml version="1.0">
+    <head>
+        <title>Andy subscriptions in feedly Cloud</title>
+    </head>
+    <body>
+        <outline text="English Blog" title="English Blog">
+            <outline type="rss" text="unixdigest.com" title="unixdigest.com" xmlUrl="https://unixdigest.com/feed.rss" htmlUrl="https://unixdigest.com"/>
+            <outline type="rss" text="Wrongthink" title="Wrongthink" xmlUrl="https://wrongthink.link/posts/index.xml" htmlUrl="https://wrongthink.link/posts/"/>
+            <outline type="rss" text="USTC jenny42's life" title="USTC jenny42's life" xmlUrl="https://jenny42.com/atom.xml" htmlUrl="https://jenny42.com/"/>
+            <outline type="rss" text="Dig" title="Dig" xmlUrl="https://digdeeper.club/atom.xml"/>
+            <outline type="rss" text="devault_fosdem" title="devault_fosdem" xmlUrl="https://drewdevault.com/blog/index.xml" htmlUrl="https://drewdevault.com"/>
+            <outline type="rss" text="brainfucksec" title="brainfucksec" xmlUrl="https://brainfucksec.github.io/atom.xml" htmlUrl="https://brainfucksec.github.io"/>
+        </outline>
+        <outline text="Omnipotent" title="Omnipotent">
+            <outline type="rss" text="HNU_CS_postgraduate" title="HNU_CS_postgraduate" xmlUrl="https://hiripple.com/feed" htmlUrl="https://hiripple.com"/>
+            <outline type="rss" text="四火的唠叨" title="四火的唠叨" xmlUrl="http://www.raychase.net/feed" htmlUrl="https://www.raychase.net"/>
+            <outline type="rss" text=" 苏洋博客" title=" 苏洋博客" xmlUrl="https://soulteary.com/feed/" htmlUrl="https://soulteary.com/feed/"/>
+            <outline type="rss" text="Cisco_爱自由土豆" title="Cisco_爱自由土豆" xmlUrl="https://dmesg.app/feed" htmlUrl="https://dmesg.app"/>
+            <outline type="rss" text="GTX690战术核显卡导弹" title="GTX690战术核显卡导弹" xmlUrl="https://www.nekopara.uk/feed/" htmlUrl="https://www.nekopara.uk/"/>
+            <outline type="rss" text="EFF基金会" title="EFF基金会" xmlUrl="https://blog.k8s.li/atom.xml" htmlUrl="https://blog.k8s.li/"/>
+            <outline type="rss" text="罗磊" title="罗磊" xmlUrl="https://rsshub.app/luolei/" htmlUrl="https://luolei.org"/>
+            <outline type="rss" text="卡瓦邦噶！" title="卡瓦邦噶！" xmlUrl="http://www.kawabangga.com/feed" htmlUrl="https://www.kawabangga.com"/>
+            <outline type="rss" text="HNU CS 03 杭州阿里" title="HNU CS 03 杭州阿里" xmlUrl="https://skywt.cn/rss.xml" htmlUrl="https://skywt.cn"/>
+            <outline type="rss" text="The First Man of Folk Thought" title="The First Man of Folk Thought" xmlUrl="https://program-think.blogspot.com/feeds/posts/default?alt=rss" htmlUrl="https://program-think.blogspot.com/"/>
+            <outline type="rss" text="NJU 16级 ByteDance Product Manager" title="NJU 16级 ByteDance Product Manager" xmlUrl="https://idealclover.top/feed/" htmlUrl="https://idealclover.top/"/>
+            <outline type="rss" text="Mozi's website" title="Mozi's website" xmlUrl="https://mozi1924.com/feed/" htmlUrl="https://mozi1924.com"/>
+            <outline type="rss" text="HNU_CS" title="HNU_CS" xmlUrl="https://cyp0633.icu/index.xml" htmlUrl="https://cyp0633.icu/"/>
+            <outline type="rss" text="Node FullStack blog" title="Node FullStack blog" xmlUrl="https://innei.in/feed" htmlUrl="https://innei.in"/>
+            <outline type="rss" text="NJU SOFTWARE INSTITUTE" title="NJU SOFTWARE INSTITUTE" xmlUrl="https://ydjsir.com.cn/atom.xml" htmlUrl="https://ydjsir.com.cn/"/>
+            <outline type="rss" text="国光" title="国光" xmlUrl="http://www.sqlsec.com/atom.xml" htmlUrl="https://www.sqlsec.com/"/>
+            <outline type="rss" text="github followers Parrhesia" title="github followers Parrhesia" xmlUrl="https://ivonblog.com/index.xml" htmlUrl="https://ivonblog.com/"/>
+            <outline type="rss" text="关注基础和核心知识" title="关注基础和核心知识" xmlUrl="https://plantegg.github.io/atom.xml" htmlUrl="https://plantegg.github.io/"/>
+            <outline type="rss" text="YYDS Sukka's Blog" title="YYDS Sukka's Blog" xmlUrl="https://blog.skk.moe/atom.xml" htmlUrl="https://blog.skk.moe/"/>
+            <outline type="rss" text="NJU 20级AI本科生" title="NJU 20级AI本科生" xmlUrl="https://blog.orangex4.workers.dev/atom.xml" htmlUrl="https://blog.orangex4.cool/"/>
+            <outline type="rss" text="HiKami Omnipotent" title="HiKami Omnipotent" xmlUrl="https://hikami.moe/feed" htmlUrl="https://hikami.moe/"/>
+            <outline type="rss" text="mac_linux_环境记录很详细" title="mac_linux_环境记录很详细" xmlUrl="https://blog.kelu.org/atom.xml" htmlUrl="https://blog.kelu.org"/>
+            <outline type="rss" text="Debian11 Blog" title="Debian11 Blog" xmlUrl="https://blog.940304.xyz/feed/" htmlUrl="https://blog.940304.xyz/"/>
+            <outline type="rss" text=" Microsoft anduin" title=" Microsoft anduin" xmlUrl="https://anduin.aiursoft.cn/rss" htmlUrl="https://anduin.aiursoft.com/"/>
+            <outline type="rss" text="Outdoor Full Stack Engineer" title="Outdoor Full Stack Engineer" xmlUrl="https://geekplux.com/feed.xml" htmlUrl="https://geekplux.com"/>
+            <outline type="rss" text="10年USTC少年班" title="10年USTC少年班" xmlUrl="https://ring0.me/atom.xml" htmlUrl="https://01.me/"/>
+            <outline type="rss" text="UESTC Fullstack blog" title="UESTC Fullstack blog" xmlUrl="https://edwardssss.github.io/atom.xml" htmlUrl="https://edwardssss.github.io/"/>
+            <outline type="rss" text="宾夕法尼亚法律硕士" title="宾夕法尼亚法律硕士" xmlUrl="https://hsu.cy/posts/feed.xml" htmlUrl="https://hsu.cy/posts/"/>
+            <outline type="rss" text="20年IT人折腾日记" title="20年IT人折腾日记" xmlUrl="http://blog.tangwudi.com/feed" htmlUrl="https://blog.tangwudi.com"/>
+            <outline type="rss" text="NJU_Lyc" title="NJU_Lyc" xmlUrl="https://blog.lyc8503.net/atom.xml" htmlUrl="https://blog.lyc8503.net/"/>
+        </outline>
+        <outline text="Tech" title="Tech">
+            <outline type="rss" text="硅步：向鹅厂大佬学技术" title="硅步：向鹅厂大佬学技术" xmlUrl="https://zhu327.github.io/feed.xml" htmlUrl="https://zhu327.github.io/"/>
+            <outline type="rss" text="Linote" title="Linote" xmlUrl="https://yangchnet.github.io/Dessert/index.xml" htmlUrl="http://yangchnet.github.io/Dessert/"/>
+            <outline type="rss" text="front-end development" title="front-end development" xmlUrl="http://best33.com/feed" htmlUrl="https://best33.com"/>
+            <outline type="rss" text="i_tomato" title="i_tomato" xmlUrl="http://igfw.net/feed" htmlUrl="https://www.igfw.net"/>
+            <outline type="rss" text="安建筑Mobiuspace_SRE_engineer（负责 AIGC 基础设施）" title="安建筑Mobiuspace_SRE_engineer（负责 AIGC 基础设施）" xmlUrl="https://thiscute.world/categories/tech/index.xml" htmlUrl="https://thiscute.world/categories/tech/"/>
+            <outline type="rss" text="97年川大_直博清华_ACM_bestpaper" title="97年川大_直博清华_ACM_bestpaper" xmlUrl="https://rsshub.app/blogs/wangyin" htmlUrl="https://www.yinwang.org"/>
+            <outline type="rss" text="xxchan's Blog" title="xxchan's Blog" xmlUrl="https://xxchan.me/feed.xml" htmlUrl="https://xxchan.me/"/>
+            <outline type="rss" text="博友圈文章写的好" title="博友圈文章写的好" xmlUrl="http://blog.xavierskip.com/feed.xml" htmlUrl="https://blog.xavierskip.com"/>
+            <outline type="rss" text="杭州前端" title="杭州前端" xmlUrl="https://tw93.fun/feed.xml" htmlUrl="https://tw93.fun"/>
+            <outline type="rss" text="Canada CS student" title="Canada CS student" xmlUrl="https://ednovas.xyz/atom.xml" htmlUrl="https://ednovas.xyz/"/>
+            <outline type="rss" text="./kwaa.dev" title="./kwaa.dev" xmlUrl="https://kwaa.dev/atom.xml" htmlUrl="https://kwaa.dev"/>
+            <outline type="rss" text="Posts on Nova Kwok's Awesome Blog" title="Posts on Nova Kwok's Awesome Blog" xmlUrl="https://nova.moe/posts/index.xml" htmlUrl="https://nova.moe/posts/"/>
+            <outline type="rss" text="Linux/Unix：印度域名" title="Linux/Unix：印度域名" xmlUrl="https://taoshu.in/feed.xml" htmlUrl="https://tao.zz.ac"/>
+            <outline type="rss" text="Nixos_LT" title="Nixos_LT" xmlUrl="https://lantian.pub/rss2.xml" htmlUrl="https://lantian.pub"/>
+            <outline type="rss" text="HelloDog_新加坡的内容多" title="HelloDog_新加坡的内容多" xmlUrl="http://wsgzao.github.io/atom.xml" htmlUrl="https://wsgzao.github.io/"/>
+            <outline type="rss" text="00后 software engineer" title="00后 software engineer" xmlUrl="https://blog.colinx.one/index.xml" htmlUrl="https://blog.colinx.one/"/>
+            <outline type="rss" text="anduin的朋友" title="anduin的朋友" xmlUrl="https://edgeneko.aiursoft.cn/rss2.xml" htmlUrl="https://edgeneko.aiursoft.com/"/>
+            <outline type="rss" text="tomato_report" title="tomato_report" xmlUrl="https://gfw.report/index.xml" htmlUrl="https://gfw.report/"/>
+            <outline type="rss" text="CatCoding" title="CatCoding" xmlUrl="https://catcoding.me/atom.xml" htmlUrl="http://catcoding.me/"/>
+            <outline type="rss" text="垠的备忘录" title="垠的备忘录" xmlUrl="https://yinwang1.substack.com/feed" htmlUrl="https://yinwang1.substack.com"/>
+            <outline type="rss" text="arch_aisuneko" title="arch_aisuneko" xmlUrl="https://aisuneko.moe/atom.xml" htmlUrl="https://aisuneko.moe/"/>
+            <outline type="rss" text="火丁笔记" title="火丁笔记" xmlUrl="http://feeds.feedburner.com/huoding/feed" htmlUrl="https://huoding.com"/>
+            <outline type="rss" text="有emacs_weekly" title="有emacs_weekly" xmlUrl="https://taxodium.ink/rss.xml" htmlUrl="https://taxodium.ink/"/>
+            <outline type="rss" text="SCNU(华南师大)，Tencent呆过" title="SCNU(华南师大)，Tencent呆过" xmlUrl="https://zgq.me/feed.xml" htmlUrl="https://zgq.me"/>
+            <outline type="rss" text="手动翻译的文章不错" title="手动翻译的文章不错" xmlUrl="https://arthurchiao.github.io/feed.xml" htmlUrl="https://arthurchiao.art/"/>
+            <outline type="rss" text="404.GURU_master" title="404.GURU_master" xmlUrl="https://404.guru/feed.xml" htmlUrl="https://404.guru"/>
+            <outline type="rss" text="华中科大" title="华中科大" xmlUrl="http://barretlee.com/rss2.xml" htmlUrl="https://www.barretlee.com/"/>
+            <outline type="rss" text="Canada:自由庄园" title="Canada:自由庄园" xmlUrl="https://ramsayleung.github.io/zh/index.xml" htmlUrl="https://ramsayleung.github.io/zh/"/>
+            <outline type="rss" text="Yiran's Blog" title="Yiran's Blog" xmlUrl="https://zdyxry.github.io/atom.xml" htmlUrl="https://zdyxry.github.io/"/>
+            <outline type="rss" text="NJU推荐的科技爱好者" title="NJU推荐的科技爱好者" xmlUrl="https://p3terx.com/feed/" htmlUrl="https://p3terx.com/"/>
+            <outline type="rss" text="ios,macos开发" title="ios,macos开发" xmlUrl="https://ming1016.github.io/atom.xml" htmlUrl="https://starming.com/"/>
+            <outline type="rss" text="Jiajun的技术笔记" title="Jiajun的技术笔记" xmlUrl="https://jiajunhuang.com/rss" htmlUrl="https://jiajunhuang.com"/>
+            <outline type="rss" text="暗虎 anhu.men" title="暗虎 anhu.men" xmlUrl="https://www.guai.win/rss.xml" htmlUrl="https://anhu.men"/>
+        </outline>
+    </body>
+</opml>
